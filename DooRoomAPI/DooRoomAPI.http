@@ -1,0 +1,6 @@
+@DooRoomAPI_HostAddress = http://localhost:5156
+
+GET {{DooRoomAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

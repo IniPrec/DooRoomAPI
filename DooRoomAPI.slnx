@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="DooRoom.Application/DooRoom.Application.csproj" />
+  <Project Path="DooRoom.Domain/DooRoom.Domain.csproj" />
+  <Project Path="DooRoom.Infrastructure/DooRoom.Infrastructure.csproj" />
+  <Project Path="DooRoomAPI/DooRoomAPI.Presentation.csproj" />
+</Solution>
